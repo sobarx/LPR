@@ -393,7 +393,27 @@
 
     "archivo": "posts/politica_norteamericana.html"
 
+},
+
+
+
+{
+
+    "id": 41,
+
+    "titulo": "Plan Piloto De La Oferta Y La Demanda Laboral",
+
+    "fecha": "2026-11-29",
+
+    "resumen": "Pobreza Extrema",
+
+    "imagen": "https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/10_Iron%C3%ADa.jpg",
+
+    "archivo": "posts/Plan_Piloto_De_La_Oferta_Y_La_Demanda_Laboral.html"
+
 }
+
+
 
 
   
