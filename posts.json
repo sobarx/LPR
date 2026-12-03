@@ -411,8 +411,25 @@
 
     "archivo": "posts/Plan_Piloto_De_La_Oferta_Y_La_Demanda_Laboral.html"
 
-}
+},
 
+
+
+{
+
+    "id": 42,
+
+    "titulo": "La Gran Empresa: Crimen Organizado",
+
+    "fecha": "2026-12-02",
+
+    "resumen": "Impacto del crimen organizado",
+
+    "imagen": "https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/la_gran_empresa_crimen_organizado_img.jpg",
+
+    "archivo": "posts/la_gran_empresa_crimen_organizado.html"
+
+}
 
 
 
