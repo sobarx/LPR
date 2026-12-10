@@ -456,6 +456,24 @@
     "resumen": "Titulares Y Mensaje De Fin De Año",
     "imagen": "https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/mensaje_de_fin_de_a%C3%B1o_img.jpg",
     "archivo": "posts/mensaje_de_fin_de_año.html"
+},
+
+
+
+{
+
+    "id": 44,
+
+    "titulo": "Descentralización Gerencial",
+
+    "fecha": "2026-12-09",
+
+    "resumen": "Descripción",
+
+    "imagen": "https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/descentralizaci%C3%B3n_gerencial.jpg",
+
+    "archivo": "posts/descentralización_gerencial.html"
+
 }
  
 ]
