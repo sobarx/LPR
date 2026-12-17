@@ -459,6 +459,24 @@
 
     "archivo": "posts/descentralización_gerencial.html"
 
+},
+
+
+
+{
+
+    "id": 45,
+
+    "titulo": "Psicoanálisis 2.0",
+
+    "fecha": "2026-12-17",
+
+    "resumen": "Análisis Político",
+
+    "imagen": "https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/la_negra_taza.jpg",
+
+    "archivo": "posts/Psicoanálisis_20.html"
+
 }
  
 ]
