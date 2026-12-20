@@ -477,6 +477,24 @@
 
     "archivo": "posts/Psicoanálisis_20.html"
 
+},
+
+
+
+{
+
+    "id": 46,
+
+    "titulo": "Arbolitos de Brócoli Rebozados",
+
+    "fecha": "2026-12-20",
+
+    "resumen": "Culinario",
+
+    "imagen": "https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/arbolitos_de_br%C3%B3coli_rebozados_img.jpg",
+
+    "archivo": "posts/arbolitos_de_brócoli_rebozados.html"
+
 }
  
 ]
