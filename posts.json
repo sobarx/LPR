@@ -495,6 +495,24 @@
 
     "archivo": "posts/arbolitos_de_brócoli_rebozados.html"
 
+},
+
+
+
+{
+
+    "id": 47,
+
+    "titulo": "La Tercera Ola De Toffler",
+
+    "fecha": "2026-12-24",
+
+    "resumen": "Comentarios de la Tercera Ola",
+
+    "imagen": "https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/la_tercera_ola_de_toffler_img.jpg",
+
+    "archivo": "posts/la_tercera_ola_de_toffler.html"
+
 }
  
 ]
