@@ -513,6 +513,24 @@
 
     "archivo": "posts/la_tercera_ola_de_toffler.html"
 
+},
+
+
+
+{
+
+    "id": 48,
+
+    "titulo": "Clima Extremo",
+
+    "fecha": "2026-12-25",
+
+    "resumen": "Consecuencias Climáticas",
+
+    "imagen": "URL_Imagen",
+
+    "archivo": "posts/Clima_Extremo.html"
+
 }
  
 ]
