@@ -7,10 +7,7 @@
     <description>Bitácora Pública</description>
     <language>es</language>
     <image>
-      <url><link rel="icon" href="https://sobarx.github.io/LPR/imagenes/favicon_ojo_logo.ico"></url>
-
-
-
+      <url>https://sobarx.github.io/LPR/imagenes/favicon_ojo_logo.png</url>
       <title>Sobarx</title>
       <link>https://sobarx.github.io/LPR/index_posts.html</link>
     </image>
@@ -18,12 +15,12 @@
       <title>RSS</title>
       <link>https://sobarx.github.io/LPR/posts/rss_sobarx.html</link>
       <guid isPermaLink="false">49</guid>
-      <pubDate> Monday, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
       <description><![CDATA[
         <p>Revista</p>
         <p><a href="https://sobarx.github.io/LPR/index_posts.html">Explorar todos los posts en el índice del blog →</a></p>
       ]]></description>
-      <enclosure url="https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/rss_img.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/rss_img.jpg" type="image/jpeg" length="12345" />
     </item>
   </channel>
 </rss>
