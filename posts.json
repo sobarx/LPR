@@ -531,6 +531,15 @@
 
     "archivo": "posts/Clima_Extremo.html"
 
+},
+
+{
+    "id": 49,
+    "titulo": "RSS",
+    "fecha": "2026-12-28",
+    "resumen": "Revista",
+    "imagen": "https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/rss_img.jpg",
+    "archivo": "posts/rss_sobarx.html"
 }
  
 ]
