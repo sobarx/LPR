@@ -8,20 +8,22 @@
     <language>es</language>
     <image>
       <url><link rel="icon" href="https://sobarx.github.io/LPR/imagenes/favicon_ojo_logo.ico"></url>
+
+
+
       <title>Sobarx</title>
       <link>https://sobarx.github.io/LPR/index_posts.html</link>
     </image>
     <item>
-      <title>Clima Extremo</title>
-      <link>https://sobarx.github.io/LPR/posts/Clima_Extremo.html</link>
-      <guid isPermaLink="false">48</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <title>RSS</title>
+      <link>https://sobarx.github.io/LPR/posts/rss_sobarx.html</link>
+      <guid isPermaLink="false">49</guid>
+      <pubDate> Monday, 28 Dec 2026 00:00:00 +0000</pubDate>
       <description><![CDATA[
-        <p>Consecuencias Climáticas</p>
+        <p>Revista</p>
         <p><a href="https://sobarx.github.io/LPR/index_posts.html">Explorar todos los posts en el índice del blog →</a></p>
       ]]></description>
-      <enclosure url="https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/Clima_Extremo_img.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/rss_img.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
-
