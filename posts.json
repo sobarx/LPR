@@ -540,6 +540,15 @@
     "resumen": "Revista",
     "imagen": "https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/rss_img.jpg",
     "archivo": "posts/rss_sobarx.html"
+},
+
+{
+    "id": 50,
+    "titulo": "Imagine-tion",
+    "fecha": "2026-12-31",
+    "resumen": "Revista de opinión ",
+    "imagen": "https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/basura_contaminacion_focoInfeccion.jpg",
+    "archivo":"posts/imagine-tion.html"
 }
  
 ]
