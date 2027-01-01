@@ -24,3 +24,40 @@
     </item>
   </channel>
 </rss>
+
+
+
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sobarx</title>
+    <link>https://sobarx.github.io/LPR/index_posts.html</link>
+    <atom:link href="https://sobarx.github.io/LPR/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Bitácora Pública</description>
+    <language>es</language>
+    <image>
+      <url>https://sobarx.github.io/LPR/imagenes/favicon_ojo_logo.png</url>
+      <title>Sobarx</title>
+      <link>https://sobarx.github.io/LPR/index_posts.html</link>
+    </image>
+    <item>
+
+
+      <title>Imagine-tion</title>
+      <link>https://sobarx.github.io/LPR/posts/imagine-tion.html</link>
+      <guid isPermaLink="false">50</guid>
+      <pubDate>thu, 31 dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+        <p>Revista de opinión </p>
+        <p><a href="https://sobarx.github.io/LPR/index_posts.html">Explorar todos los posts en el índice del blog →</a></p>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/sobarx/LPR/refs/heads/main/imagenes/basura_contaminacion_focoInfeccion.jpg" type="image/jpeg" length="12345" />
+    </item>
+  </channel>
+</rss>
+
+
+
+
